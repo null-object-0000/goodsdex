@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T07:00:50Z",
+  "generatedAt": "2026-12-09T03:58:52Z",
   "sources": [
     {
       "sourceId": "refresh-prices",
       "workflow": ".github/workflows/refresh-prices.yml",
       "expectedIntervalMinutes": 1440,
-      "lastAttemptAt": "2026-12-08T06:09:07Z",
+      "lastAttemptAt": "2026-12-09T03:49:39Z",
       "lastSuccessAt": "2026-12-08T06:27:07Z",
-      "conclusion": "success",
-      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/47999843009",
+      "conclusion": "in_progress",
+      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/48223807821",
       "error": null,
       "stale": false,
       "staleReason": null
@@ -17,13 +17,13 @@
       "sourceId": "refresh-apple",
       "workflow": ".github/workflows/refresh-apple.yml",
       "expectedIntervalMinutes": 1440,
-      "lastAttemptAt": "2026-12-08T06:11:48Z",
+      "lastAttemptAt": "2026-12-09T03:51:53Z",
       "lastSuccessAt": "2026-11-22T00:04:17Z",
-      "conclusion": "failure",
-      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/48000219424",
-      "error": "Process completed with exit code 1.",
+      "conclusion": "in_progress",
+      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/48224086784",
+      "error": null,
       "stale": true,
-      "staleReason": "已 390.9 小时无成功运行（预期每 1440 分钟）"
+      "staleReason": "已 411.9 小时无成功运行（预期每 1440 分钟）"
     },
     {
       "sourceId": "refresh-hp",
@@ -35,7 +35,7 @@
       "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/47657639506",
       "error": "Process completed with exit code 1.",
       "stale": true,
-      "staleReason": "已 377.5 小时无成功运行（预期每 10080 分钟）"
+      "staleReason": "已 398.4 小时无成功运行（预期每 10080 分钟）"
     },
     {
       "sourceId": "refresh-atour",
@@ -47,7 +47,7 @@
       "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/47736436094",
       "error": "Process completed with exit code 1.",
       "stale": true,
-      "staleReason": "已 364.9 小时无成功运行（预期每 10080 分钟）"
+      "staleReason": "已 385.9 小时无成功运行（预期每 10080 分钟）"
     },
     {
       "sourceId": "refresh-cars",
@@ -59,7 +59,7 @@
       "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/47655949613",
       "error": "Process completed with exit code 1.",
       "stale": true,
-      "staleReason": "已 378.1 小时无成功运行（预期每 10080 分钟）"
+      "staleReason": "已 399.1 小时无成功运行（预期每 10080 分钟）"
     },
     {
       "sourceId": "publish-release",
