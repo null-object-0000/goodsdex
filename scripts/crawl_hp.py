@@ -84,6 +84,10 @@ def json_after(text, marker):
         raise ValueError('missing ' + marker)
     return json.JSONDecoder().raw_decode(text[pos + len(marker):].lstrip())[0]
 
+class RelayUnavailable(RuntimeError):
+    """Temporary failure reaching the domestic reader, rather than an HP response."""
+
+
 class Client:
     def __init__(self, raw=None, interval_from_start=False):
         self.interval_from_start = interval_from_start
@@ -107,7 +111,8 @@ class Client:
         except HTTPError as exc:
             try:message=str(json.load(exc).get('error',''))[:200].replace(self.relay_token,'[REDACTED]')
             except Exception:message=''
-            raise RuntimeError('HP source reader HTTP ' + str(exc.code) + (': '+message if message else '')) from None
+            error = RelayUnavailable if exc.code in (502, 503, 504) else RuntimeError
+            raise error('HP source reader HTTP ' + str(exc.code) + (': '+message if message else '')) from None
         data = base64.b64decode(payload['body_base64'], validate=True)
         if payload['url'] != url or payload['bytes'] != len(data) or payload['sha256'] != hashlib.sha256(data).hexdigest():
             raise ValueError('HP source reader evidence digest mismatch')
@@ -125,8 +130,11 @@ class Client:
             except HTTPError as exc:
                 if exc.code not in (403, 429, 500, 502, 503, 504) or attempt == 2:
                     raise
-                # Bounded serial retries; a browser UA checks simple UA rejection.
-                time.sleep(5 * (2 ** attempt))
+            except RelayUnavailable:
+                if attempt == 2:
+                    raise
+            # Bounded serial retries; a browser UA checks simple UA rejection.
+            time.sleep(5 * (2 ** attempt))
 
     def _get_once(self, url, attempt=0):
         host = urlparse(url).netloc

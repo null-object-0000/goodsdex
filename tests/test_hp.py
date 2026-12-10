@@ -318,6 +318,20 @@ def test_domestic_reader_transport_rejection_is_not_misreported_as_official_403(
         hp.Client(interval_from_start=True).get(URL)
 
 
+def test_domestic_reader_retries_gateway_errors_without_recording_them_as_source_evidence(monkeypatch):
+    monkeypatch.setenv('HP_SOURCE_API_URL', 'https://catalog.example.test/')
+    monkeypatch.setenv('HP_SOURCE_API_TOKEN', 'x'*64)
+    raw=FIXTURE.encode()
+    payload=dict(url=URL,final_url=URL,status=200,redirects=[],content_type='text/html',bytes=len(raw),sha256=hp.hashlib.sha256(raw).hexdigest(),fetched_at='2026-12-10T00:00:00Z',body_base64=hp.base64.b64encode(raw).decode())
+    unavailable=hp.HTTPError('https://catalog.example.test/admin/api/catalog/hp-source',502,'Bad Gateway',{},io.BytesIO(b'bad gateway'))
+    client=hp.Client(interval_from_start=True)
+    with patch.object(hp.urllib.request, 'urlopen', side_effect=[unavailable, io.BytesIO(json.dumps(payload).encode())]) as open_url:
+        with patch.object(hp.time, 'sleep'):
+            data,info=client.get(URL)
+    assert open_url.call_count==2
+    assert data==raw and client.requests==[info]
+
+
 def test_known_replacement_redirect_retires_original_without_borrowing_replacement_configuration():
     row=hp.parse_product(FIXTURE,URL,'2026-11-17T00:00:00Z')[0]
     original=dict(row,id='CN:hp_cn:sku:OLDPA',part_number='OLDPA',price=999)
