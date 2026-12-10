@@ -57,6 +57,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/collect-base
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
       - name: Verify the original Apple publication and current data commit
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -75,7 +78,7 @@ jobs:
           OSS_ACCESS_KEY_ID: ${{ secrets.OSS_ACCESS_KEY_ID }}
           OSS_ACCESS_KEY_SECRET: ${{ secrets.OSS_ACCESS_KEY_SECRET }}
         run: |
-          python3 -m pip install --quiet oss2
+          python3 -m pip install --quiet Pillow requests oss2
           node scripts/publish_mysql.mjs _data/public
       - uses: actions/upload-artifact@v4
         with:
