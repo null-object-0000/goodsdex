@@ -4,7 +4,7 @@ import {plan,hash,publishHistory,publish} from '../scripts/publish_mysql.mjs';
 import {mkdtemp,writeFile,rm,mkdir} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import path from 'node:path';
-import {gzipSync} from 'node:zlib';
+import {gzipSync,gunzipSync} from 'node:zlib';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import {atourIdentity} from '../scripts/atour-name-update.mjs';
@@ -41,6 +41,28 @@ test('Image uploads start only after verified shards pass the source identity gu
 test('Additions and price updates produce deltas, absent source IDs are retained',()=>{
   const row={id:'CN:mi_cn:1',name:'小米音箱',price:199};
   assert.deepEqual(plan([row],{rows:[{id:row.id,sha256:'old',identity:{name:row.name}},{id:'retained',sha256:'old'}]}),[row]);
+});
+test('Large product envelopes are split and importer errors retain a redacted reason',async t=>{
+  const root=await mkdtemp(path.join(tmpdir(),'mysql-large-'));
+  t.after(()=>rm(root,{recursive:true,force:true}));
+  await mkdir(path.join(root,'detail'));
+  const rows=Array.from({length:6},(_,i)=>({id:'apple:'+i,name:'Mac '+i,source:'x'.repeat(1_700_000)}));
+  const bytes=Buffer.from(JSON.stringify(Object.fromEntries(rows.map(row=>[row.id,row]))));
+  await writeFile(path.join(root,'detail/00.json'),bytes);
+  await writeFile(path.join(root,'meta.json'),JSON.stringify({files:{'detail/00.json':{sha256:createHash('sha256').update(bytes).digest('hex'),bytes:bytes.length}}}));
+  const token='a'.repeat(64);
+  const uploads=[];
+  const fetchImpl=async (url,options)=>{
+    if(url.pathname.endsWith('/baseline'))return Response.json({rows:[],version:'original'});
+    const payload=gunzipSync(options.body);
+    assert.ok(payload.length<8*1024*1024);
+    uploads.push(JSON.parse(payload));
+    if(uploads.length===1)return Response.json({version:'updated'});
+    return Response.json({error:'Query inactivity timeout\n'+token},{status:400});
+  };
+  await assert.rejects(publish({root,baseUrl:'https://api.example.test',token,fetchImpl}),
+    /HTTP 400 · Query inactivity timeout \[REDACTED\]/);
+  assert.deepEqual(uploads.map(batch=>[batch.base_version,batch.rows.length]),[['original',3],['updated',3]]);
 });
 test('Price history sends stable compressed chunks and only the appended tail on the next run',async t=>{
   const root=await mkdtemp(path.join(tmpdir(),'mysql-history-'));t.after(()=>rm(root,{recursive:true,force:true}));

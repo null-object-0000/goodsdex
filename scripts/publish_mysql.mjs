@@ -9,6 +9,12 @@ import {spawnSync} from 'node:child_process';
 import {canUpdateAtourName} from './atour-name-update.mjs';
 import {canUpdateHpName} from './hp-name-update.mjs';
 
+// Large source envelopes are written to several MySQL projections. Target
+// smaller batches so a valid request stays within the importer's SQL budget.
+const targetBatchBytes = 8 * 1024 * 1024;
+const maxBatchBytes = 31 * 1024 * 1024;
+const maxBatchWireBytes = 7 * 1024 * 1024;
+
 export function canonical(v){return Array.isArray(v)?v.map(canonical):v&&typeof v==='object'?Object.fromEntries(Object.keys(v).sort().map(k=>[k,canonical(v[k])])):v;}
 export const hash=v=>createHash('sha256').update(JSON.stringify(canonical(v))).digest('hex');
 const normalized=v=>String(v??'').normalize('NFKC').replace(/\s+/g,'').toLowerCase();
@@ -74,7 +80,17 @@ export async function publish({root,baseUrl,token,fetchImpl=fetch,dryRun=false,m
     for(let attempt=0;attempt<3;attempt++){
       const response=await fetchImpl(new URL('/admin/api/catalog/'+name,endpoint),{method:wire?'POST':'GET',headers:{authorization:'Bearer '+token,...(wire?{'content-type':'application/json','content-encoding':'gzip'}:{})},body:wire,signal:AbortSignal.timeout(120000),redirect:'error'}).catch(error=>{if(attempt===2)throw Error('Catalogue API network failure');return null;});
       if(!response)continue;
-      if(!response.ok){if(response.status>=500&&attempt<2)continue;throw Error(`Catalogue API rejected ${name}: HTTP ${response.status}`);}
+      if(!response.ok){
+        if(response.status>=500&&attempt<2){
+          await response.body?.cancel().catch(()=>{});
+          continue;
+        }
+        const payload=await response.json().catch(()=>null);
+        const reason=typeof payload?.error==='string'
+          ? payload.error.replaceAll(token,'[REDACTED]').replace(/\s+/g,' ').slice(0,200)
+          : '';
+        throw Error(`Catalogue API rejected ${name}: HTTP ${response.status}${reason ? ' · '+reason : ''}`);
+      }
       return response.json();
     }
   };
@@ -90,7 +106,18 @@ export async function publish({root,baseUrl,token,fetchImpl=fetch,dryRun=false,m
   let version=baseline.version,wireBytes=0,batches=0;
   if(!dryRun)for(let start=0;start<changed.length;){
     let batchRows=changed.slice(start,start+50),data,batch;
-    for(;;){data={base_version:version,source_id:'goodsdex',rows:batchRows};batch={...data,batch_id:hash(data)};const plain=Buffer.byteLength(JSON.stringify(batch)),size=gzipSync(JSON.stringify(batch)).length;if(plain<=31*1024*1024&&size<=7*1024*1024){wireBytes+=size;break;}if(batchRows.length===1)throw Error('Single source record exceeds bounded importer capacity');batchRows=batchRows.slice(0,Math.ceil(batchRows.length/2));}
+    for(;;){
+      data={base_version:version,source_id:'goodsdex',rows:batchRows};
+      batch={...data,batch_id:hash(data)};
+      const json=JSON.stringify(batch);
+      const plain=Buffer.byteLength(json);
+      if(plain<=targetBatchBytes || (batchRows.length===1 && plain<=maxBatchBytes)){
+        const size=gzipSync(json).length;
+        if(size<=maxBatchWireBytes){wireBytes+=size;break;}
+      }
+      if(batchRows.length===1)throw Error('Single source record exceeds bounded importer capacity');
+      batchRows=batchRows.slice(0,Math.ceil(batchRows.length/2));
+    }
     const result=await request('import',batch);version=result.version;batches++;start+=batchRows.length;
   }
   const history=await publishHistory({root,meta,baseline,request,dryRun});
