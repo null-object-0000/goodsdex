@@ -52,18 +52,21 @@ test('Large product envelopes are split and importer errors retain a redacted re
   await writeFile(path.join(root,'meta.json'),JSON.stringify({files:{'detail/00.json':{sha256:createHash('sha256').update(bytes).digest('hex'),bytes:bytes.length}}}));
   const token='a'.repeat(64);
   const uploads=[];
+  const delays=[];
   const fetchImpl=async (url,options)=>{
     if(url.pathname.endsWith('/baseline'))return Response.json({rows:[],version:'original'});
     const payload=gunzipSync(options.body);
     assert.ok(payload.length<8*1024*1024);
     uploads.push(JSON.parse(payload));
+    if(uploads.length===1)throw new TypeError('fetch failed',{cause:{code:'ECONNRESET'}});
     if(uploads.length<=3)return new Response('Gateway Timeout',{status:504});
     if(uploads.length===4)return Response.json({version:'updated'});
     return Response.json({error:'Query inactivity timeout\n'+token},{status:400});
   };
-  await assert.rejects(publish({root,baseUrl:'https://api.example.test',token,fetchImpl}),
+  await assert.rejects(publish({root,baseUrl:'https://api.example.test',token,fetchImpl,retryWait:async ms=>delays.push(ms)}),
     /HTTP 400 · Query inactivity timeout \[REDACTED\]/);
   assert.deepEqual(uploads.slice(0,4),Array(4).fill(uploads[0]));
+  assert.deepEqual(delays,[5000,10000,20000]);
   assert.deepEqual(uploads.slice(-2).map(batch=>[batch.base_version,batch.rows.length]),[['original',3],['updated',3]]);
 });
 test('Price history sends stable compressed chunks and only the appended tail on the next run',async t=>{

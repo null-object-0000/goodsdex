@@ -6,6 +6,7 @@ import {gzipSync,createGunzip} from 'node:zlib';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {spawnSync} from 'node:child_process';
+import {setTimeout as wait} from 'node:timers/promises';
 import {canUpdateAtourName} from './atour-name-update.mjs';
 import {canUpdateHpName} from './hp-name-update.mjs';
 
@@ -71,7 +72,7 @@ export async function publishHistory({root,meta,baseline,request,dryRun}) {
   return {chunks,wireBytes};
 }
 
-export async function publish({root,baseUrl,token,fetchImpl=fetch,dryRun=false,mirrorImages}){
+export async function publish({root,baseUrl,token,fetchImpl=fetch,dryRun=false,mirrorImages,retryWait=wait}){
   const endpoint=new URL(baseUrl);
   if(endpoint.protocol!=='https:'||endpoint.username||endpoint.password)throw Error('An HTTPS catalogue API URL is required');
   if(!token||token.length<32)throw Error('Dedicated catalogue import token is required');
@@ -82,11 +83,23 @@ export async function publish({root,baseUrl,token,fetchImpl=fetch,dryRun=false,m
     const attempts=name==='import'?4:3;
     for(let attempt=0;attempt<attempts;attempt++){
       const last=attempt===attempts-1;
-      const response=await fetchImpl(new URL('/admin/api/catalog/'+name,endpoint),{method:wire?'POST':'GET',headers:{authorization:'Bearer '+token,...(wire?{'content-type':'application/json','content-encoding':'gzip'}:{})},body:wire,signal:AbortSignal.timeout(name==='import'?180000:120000),redirect:'error'}).catch(()=>{if(last)throw Error('Catalogue API network failure');return null;});
-      if(!response)continue;
+      const retryDelay=5000*2**attempt;
+      let response;
+      try {
+        response=await fetchImpl(new URL('/admin/api/catalog/'+name,endpoint),{method:wire?'POST':'GET',headers:{authorization:'Bearer '+token,...(wire?{'content-type':'application/json','content-encoding':'gzip'}:{})},body:wire,signal:AbortSignal.timeout(name==='import'?180000:120000),redirect:'error'});
+      } catch (error) {
+        if(last){
+          const cause=error.cause?.code || error.code || error.name;
+          const code=/^[A-Za-z0-9_]{1,40}$/.test(cause)?' · '+cause:'';
+          throw Error(`Catalogue API network failure during ${name}${code}`);
+        }
+        await retryWait(retryDelay);
+        continue;
+      }
       if(!response.ok){
         if(response.status>=500&&!last){
           await response.body?.cancel().catch(()=>{});
+          await retryWait(retryDelay);
           continue;
         }
         const payload=await response.json().catch(()=>null);
