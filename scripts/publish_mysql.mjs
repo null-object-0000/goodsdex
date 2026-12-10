@@ -77,11 +77,15 @@ export async function publish({root,baseUrl,token,fetchImpl=fetch,dryRun=false,m
   if(!token||token.length<32)throw Error('Dedicated catalogue import token is required');
   const request=async(name,body)=>{
     const wire=body?gzipSync(JSON.stringify(body)):null;
-    for(let attempt=0;attempt<3;attempt++){
-      const response=await fetchImpl(new URL('/admin/api/catalog/'+name,endpoint),{method:wire?'POST':'GET',headers:{authorization:'Bearer '+token,...(wire?{'content-type':'application/json','content-encoding':'gzip'}:{})},body:wire,signal:AbortSignal.timeout(120000),redirect:'error'}).catch(error=>{if(attempt===2)throw Error('Catalogue API network failure');return null;});
+    // An edge timeout can precede the importer's COMMIT deadline. Resend the
+    // same wire body and batch ID so a completed COMMIT can be acknowledged.
+    const attempts=name==='import'?4:3;
+    for(let attempt=0;attempt<attempts;attempt++){
+      const last=attempt===attempts-1;
+      const response=await fetchImpl(new URL('/admin/api/catalog/'+name,endpoint),{method:wire?'POST':'GET',headers:{authorization:'Bearer '+token,...(wire?{'content-type':'application/json','content-encoding':'gzip'}:{})},body:wire,signal:AbortSignal.timeout(name==='import'?180000:120000),redirect:'error'}).catch(()=>{if(last)throw Error('Catalogue API network failure');return null;});
       if(!response)continue;
       if(!response.ok){
-        if(response.status>=500&&attempt<2){
+        if(response.status>=500&&!last){
           await response.body?.cancel().catch(()=>{});
           continue;
         }

@@ -57,12 +57,14 @@ test('Large product envelopes are split and importer errors retain a redacted re
     const payload=gunzipSync(options.body);
     assert.ok(payload.length<8*1024*1024);
     uploads.push(JSON.parse(payload));
-    if(uploads.length===1)return Response.json({version:'updated'});
+    if(uploads.length<=3)return new Response('Gateway Timeout',{status:504});
+    if(uploads.length===4)return Response.json({version:'updated'});
     return Response.json({error:'Query inactivity timeout\n'+token},{status:400});
   };
   await assert.rejects(publish({root,baseUrl:'https://api.example.test',token,fetchImpl}),
     /HTTP 400 · Query inactivity timeout \[REDACTED\]/);
-  assert.deepEqual(uploads.map(batch=>[batch.base_version,batch.rows.length]),[['original',3],['updated',3]]);
+  assert.deepEqual(uploads.slice(0,4),Array(4).fill(uploads[0]));
+  assert.deepEqual(uploads.slice(-2).map(batch=>[batch.base_version,batch.rows.length]),[['original',3],['updated',3]]);
 });
 test('Price history sends stable compressed chunks and only the appended tail on the next run',async t=>{
   const root=await mkdtemp(path.join(tmpdir(),'mysql-history-'));t.after(()=>rm(root,{recursive:true,force:true}));
