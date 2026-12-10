@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T04:54:13Z",
+  "generatedAt": "2026-12-10T07:51:19Z",
   "sources": [
     {
       "sourceId": "refresh-prices",
       "workflow": ".github/workflows/refresh-prices.yml",
       "expectedIntervalMinutes": 1440,
-      "lastAttemptAt": "2026-12-09T03:49:39Z",
+      "lastAttemptAt": "2026-12-10T07:43:13Z",
       "lastSuccessAt": "2026-12-09T04:06:44Z",
-      "conclusion": "success",
-      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/48223807821",
+      "conclusion": "in_progress",
+      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/48498059199",
       "error": null,
       "stale": false,
       "staleReason": null
@@ -17,49 +17,49 @@
       "sourceId": "refresh-apple",
       "workflow": ".github/workflows/refresh-apple.yml",
       "expectedIntervalMinutes": 1440,
-      "lastAttemptAt": "2026-12-09T03:51:53Z",
+      "lastAttemptAt": "2026-12-10T07:48:02Z",
       "lastSuccessAt": "2026-11-22T00:04:17Z",
-      "conclusion": "failure",
-      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/48224086784",
-      "error": "The operation was canceled.",
+      "conclusion": "in_progress",
+      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/48498768675",
+      "error": null,
       "stale": true,
-      "staleReason": "已 412.8 小时无成功运行（预期每 1440 分钟）"
+      "staleReason": "已 439.8 小时无成功运行（预期每 1440 分钟）"
     },
     {
       "sourceId": "refresh-hp",
       "workflow": ".github/workflows/refresh-hp.yml",
       "expectedIntervalMinutes": 10080,
-      "lastAttemptAt": "2026-12-06T13:53:55Z",
+      "lastAttemptAt": "2026-12-10T07:48:02Z",
       "lastSuccessAt": "2026-11-22T13:32:48Z",
-      "conclusion": "failure",
-      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/47657639506",
-      "error": "Process completed with exit code 1.",
+      "conclusion": "in_progress",
+      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/48498769601",
+      "error": null,
       "stale": true,
-      "staleReason": "已 399.4 小时无成功运行（预期每 10080 分钟）"
+      "staleReason": "已 426.3 小时无成功运行（预期每 10080 分钟）"
     },
     {
       "sourceId": "refresh-atour",
       "workflow": ".github/workflows/refresh-atour.yml",
       "expectedIntervalMinutes": 10080,
-      "lastAttemptAt": "2026-12-07T02:33:44Z",
+      "lastAttemptAt": "2026-12-10T07:49:50Z",
       "lastSuccessAt": "2026-11-23T02:06:26Z",
-      "conclusion": "failure",
-      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/47736436094",
-      "error": "Process completed with exit code 1.",
+      "conclusion": "in_progress",
+      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/48499028402",
+      "error": null,
       "stale": true,
-      "staleReason": "已 386.8 小时无成功运行（预期每 10080 分钟）"
+      "staleReason": "已 413.7 小时无成功运行（预期每 10080 分钟）"
     },
     {
       "sourceId": "refresh-cars",
       "workflow": ".github/workflows/refresh-cars.yml",
       "expectedIntervalMinutes": 10080,
-      "lastAttemptAt": "2026-12-06T13:36:19Z",
+      "lastAttemptAt": "2026-12-10T07:48:02Z",
       "lastSuccessAt": "2026-11-22T12:54:51Z",
-      "conclusion": "failure",
-      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/47655949613",
-      "error": "Process completed with exit code 1.",
+      "conclusion": "in_progress",
+      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/48498768825",
+      "error": null,
       "stale": true,
-      "staleReason": "已 400.0 小时无成功运行（预期每 10080 分钟）"
+      "staleReason": "已 426.9 小时无成功运行（预期每 10080 分钟）"
     },
     {
       "sourceId": "publish-release",
