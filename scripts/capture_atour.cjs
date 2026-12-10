@@ -1,5 +1,8 @@
 /* Anonymous official H5 reader. Never persists headers, cookies, storage or tokens. */
 const fs = require('node:fs');
+const STOREFRONT = 'https://h5mall.yaduo.com';
+const STORE_SCRIPTS = 'https://ack-frontend-oss.yaduo.com';
+const STORE_API = 'https://api-shoppingmall.yaduo.com';
 const READ_PATHS = new Set([
  '/common/getPublicKey/v1', '/index/getConfig',
  '/goods/spu/pageByParam', '/goods/spu/pageByParam/v1',
@@ -8,8 +11,9 @@ const READ_PATHS = new Set([
 ]);
 function skipResource(url, type) {
  const u = new URL(url);
- return ['image', 'media', 'font'].includes(type) ||
-  (u.hostname === 'oss-front-code-prod-c.yaduo.com' && u.pathname.startsWith('/manual/collect-privity'));
+ if (u.origin === STOREFRONT) return !['document', 'script'].includes(type);
+ if (u.origin === STORE_SCRIPTS) return type !== 'script' || !u.pathname.startsWith('/static-all/atour-planet-h5/');
+ return u.origin !== STORE_API;
 }
 function saveBusiness(out, value) {
  const check=x=>{if(Array.isArray(x))x.forEach(check);else if(x&&typeof x==='object')for(const [k,v] of Object.entries(x)){
@@ -23,8 +27,8 @@ async function capture(out) {
  const browser=await chromium.launch({executablePath:process.env.CHROME_PATH || undefined,headless:true,args:['--no-sandbox']});
  try {
   const context=await browser.newContext();
-  // The synchronous analytics script can stall DOMContentLoaded from Actions.
-  // It is unrelated to the anonymous catalogue reader and is never collected.
+  // Stylesheets and third-party scripts can delay page events from overseas
+  // runners. Only the official page, its JS bundles and catalogue reads matter.
   await context.route('**/*', async route => {
    if (skipResource(route.request().url(), route.request().resourceType())) await route.abort();
    else await route.continue();
@@ -46,6 +50,12 @@ async function capture(out) {
    } finally {done();}
   });
   const page=await context.newPage();
+  const failedResources=new Set();
+  page.on('requestfailed', req=>{
+   const url=new URL(req.url());
+   if(!skipResource(req.url(),req.resourceType()) && failedResources.size<10)
+    failedResources.add(`${url.origin}${url.pathname}: ${req.failure()?.errorText || 'request failed'}`);
+  });
   page.on('response', response=>{
    const u=new URL(response.url());
    if(u.hostname==='api-shoppingmall.yaduo.com'){
@@ -53,13 +63,18 @@ async function capture(out) {
     if(record)record.status=response.status();
    }
   });
-  await page.goto('https://h5mall.yaduo.com/',{waitUntil:'domcontentloaded',timeout:60000});
-  // Analytics/images can keep networkidle pending forever; wait for the actual reader.
-  await page.waitForFunction(()=>{
-   if(!window.webpackJsonp)return false;
-   if(!window.atourRequire)window.webpackJsonp.push([[991239],{},r=>window.atourRequire=r]);
-   try{window.atourApi=window.atourRequire(5251);return typeof window.atourApi.pg==='function';}catch{return false;}
-  },null,{timeout:60000});
+  try {
+   const landing=await page.goto(STOREFRONT+'/',{waitUntil:'commit',timeout:30000});
+   if(!landing?.ok())throw Error(`Atour storefront HTTP ${landing?.status()}`);
+   await page.waitForFunction(()=>{
+    if(!window.webpackJsonp)return false;
+    if(!window.atourRequire)window.webpackJsonp.push([[991239],{},r=>window.atourRequire=r]);
+    try{window.atourApi=window.atourRequire(5251);return typeof window.atourApi.pg==='function';}catch{return false;}
+   },null,{timeout:60000});
+  } catch (error) {
+   if(failedResources.size)console.error([...failedResources].join('\n'));
+   throw error;
+  }
   const call=async(method,args)=>{
    for(let attempt=0;attempt<3;attempt++){
     try{return await page.evaluate(async({method,args})=>await window.atourApi[method](args),{method,args});}

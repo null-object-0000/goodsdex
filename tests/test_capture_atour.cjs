@@ -14,6 +14,8 @@ test('current anonymous storefront reads are allowed, account and order writes s
 test('nonessential synchronous analytics is skipped while official application scripts remain readable', () => {
  assert.ok(skipResource('https://oss-front-code-prod-c.yaduo.com/manual/collect-privity-v5.0.0.js', 'script'));
  assert.ok(!skipResource('https://ack-frontend-oss.yaduo.com/static-all/atour-planet-h5/prod/current/js/app.js', 'script'));
+ assert.ok(!skipResource('https://h5mall.yaduo.com/', 'document'));
+ assert.ok(skipResource('https://ack-frontend-oss.yaduo.com/static-all/atour-planet-h5/prod/current/css/app.css', 'stylesheet'));
  assert.ok(!skipResource('https://api-shoppingmall.yaduo.com/common/getPublicKey/v1', 'xhr'));
  assert.ok(skipResource('https://xbu-qiniu.yaduo.com/photo.jpg', 'image'));
 });
