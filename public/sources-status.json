@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-12T10:59:09Z",
+  "generatedAt": "2026-12-13T08:00:46Z",
   "sources": [
     {
       "sourceId": "refresh-prices",
       "workflow": ".github/workflows/refresh-prices.yml",
       "expectedIntervalMinutes": 1440,
-      "lastAttemptAt": "2026-12-12T09:46:17Z",
+      "lastAttemptAt": "2026-12-13T07:37:40Z",
       "lastSuccessAt": "2026-12-12T10:11:04Z",
-      "conclusion": "success",
-      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/48959496986",
-      "error": null,
+      "conclusion": "failure",
+      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/49082775028",
+      "error": "Process completed with exit code 1.",
       "stale": false,
       "staleReason": null
     },
@@ -17,10 +17,10 @@
       "sourceId": "refresh-apple",
       "workflow": ".github/workflows/refresh-apple.yml",
       "expectedIntervalMinutes": 1440,
-      "lastAttemptAt": "2026-12-12T09:50:27Z",
+      "lastAttemptAt": "2026-12-13T07:39:52Z",
       "lastSuccessAt": "2026-12-12T10:40:52Z",
-      "conclusion": "success",
-      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/48959868277",
+      "conclusion": "in_progress",
+      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/49082959945",
       "error": null,
       "stale": false,
       "staleReason": null
