@@ -15,7 +15,7 @@
    "currency": "CNY",
    "price_kind": "sku",
    "price_status": "provided",
-   "price_fetched_at": "2026-12-17T08:29:02+08:00",
+   "price_fetched_at": "2026-12-18T06:23:21+08:00",
    "variant_attrs": {
     "dimensionCharging": {
      "value": "usbc",
@@ -37,16 +37,16 @@
     "img_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-5-select-202609_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=eFJocjZCNlgzZlpSRHllMEpvT0N5MFc3QXkrd1lOczBINzN1b204SXc5djNHc3NlSmU2dzJyR1kxZEwyTE1neUJkRlpCNVhYU3AwTldRQldlSnpRa081UnNNSklyczA1UVE2Mk05aktxd1E"
    },
    "selected_from": {
-    "name": "7539aa2ab4d3263c",
-    "part_number": "197aceacddead7cc",
-    "dimensionCharging": "ea1fae0a43897f72",
-    "price": "7b88761055b5f085",
-    "img_url": "722d1f72a87baf76"
+    "name": "02bcf34723eebf98",
+    "part_number": "6fea9de4e8c331a0",
+    "dimensionCharging": "3ff06eccbd55295a",
+    "price": "2b44760f67af4d7b",
+    "img_url": "c2ef4712fafecd00"
    }
   },
   "captures": [
    {
-    "capture_id": "0350d55395b9",
+    "capture_id": "81a9ecf4bfb6",
     "source": "apple_cn",
     "url": "https://www.apple.com.cn/shop/buy-airpods/airpods-5",
     "method": "GET",
@@ -55,19 +55,19 @@
     "status": "success",
     "http_status": 200,
     "error": "",
-    "response_raw": "<externalized:76176e7ba6c715296084955095a72128d65f44dc4d259e931b649a1a34cd765e>",
-    "response_hash": "76176e7ba6c71529",
-    "raw_ref": "data/apple/raw/76176e7ba6c715296084955095a72128d65f44dc4d259e931b649a1a34cd765e.html",
+    "response_raw": "<externalized:7334d34d9e8a48c5c6ccf936df747b999e77a8c060dd011f3db3ed7881b4bd82>",
+    "response_hash": "7334d34d9e8a48c5",
+    "raw_ref": "data/apple/raw/7334d34d9e8a48c5c6ccf936df747b999e77a8c060dd011f3db3ed7881b4bd82.html",
     "parser_version": "apple-cn-v1",
-    "fetched_at": "2026-12-17T08:29:02+08:00",
+    "fetched_at": "2026-12-18T06:23:21+08:00",
     "declared_at": ""
    }
   ],
   "assertions": [
    {
-    "assertion_id": "7539aa2ab4d3263c",
+    "assertion_id": "02bcf34723eebf98",
     "subject_id": "CN:apple_cn:commodity:MKFW4CH/A",
-    "capture_id": "0350d55395b9",
+    "capture_id": "81a9ecf4bfb6",
     "source": "apple_cn",
     "attribute": "name",
     "raw_value": "购买 AirPods 5 - Apple (中国大陆)",
@@ -83,9 +83,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "197aceacddead7cc",
+    "assertion_id": "6fea9de4e8c331a0",
     "subject_id": "CN:apple_cn:commodity:MKFW4CH/A",
-    "capture_id": "0350d55395b9",
+    "capture_id": "81a9ecf4bfb6",
     "source": "apple_cn",
     "attribute": "part_number",
     "raw_value": "MKFW4CH/A",
@@ -101,9 +101,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "ea1fae0a43897f72",
+    "assertion_id": "3ff06eccbd55295a",
     "subject_id": "CN:apple_cn:commodity:MKFW4CH/A",
-    "capture_id": "0350d55395b9",
+    "capture_id": "81a9ecf4bfb6",
     "source": "apple_cn",
     "attribute": "dimensionCharging",
     "raw_value": "usbc",
@@ -119,9 +119,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "7b88761055b5f085",
+    "assertion_id": "2b44760f67af4d7b",
     "subject_id": "CN:apple_cn:commodity:MKFW4CH/A",
-    "capture_id": "0350d55395b9",
+    "capture_id": "81a9ecf4bfb6",
     "source": "apple_cn",
     "attribute": "price",
     "raw_value": "999.00",
@@ -142,9 +142,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "722d1f72a87baf76",
+    "assertion_id": "c2ef4712fafecd00",
     "subject_id": "CN:apple_cn:commodity:MKFW4CH/A",
-    "capture_id": "0350d55395b9",
+    "capture_id": "81a9ecf4bfb6",
     "source": "apple_cn",
     "attribute": "img_url",
     "raw_value": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-5-select-202609_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=eFJocjZCNlgzZlpSRHllMEpvT0N5MFc3QXkrd1lOczBINzN1b204SXc5djNHc3NlSmU2dzJyR1kxZEwyTE1neUJkRlpCNVhYU3AwTldRQldlSnpRa081UnNNSklyczA1UVE2Mk05aktxd1E",
@@ -160,7 +160,7 @@
     "normalization_rule_version": ""
    }
   ],
-  "fetched_at": "2026-12-17T08:29:02+08:00",
+  "fetched_at": "2026-12-18T06:23:21+08:00",
   "discovery": {
    "scope": "official_CN_preconfigured_SKUs",
    "completeness": "partial",
@@ -188,7 +188,7 @@
    "currency": "CNY",
    "price_kind": "sku",
    "price_status": "provided",
-   "price_fetched_at": "2026-12-17T08:29:02+08:00",
+   "price_fetched_at": "2026-12-18T06:23:21+08:00",
    "variant_attrs": {
     "dimensionCharging": {
      "value": "wirelesscharging",
@@ -210,16 +210,16 @@
     "img_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-5-wcc-select-202609_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=aFZUWmUrUDM2bFVzejhMU3AxSHJHendJQVRIbmUrVkgvaHR4ajlmK3pJN0hJa2hkRmxkTlJIMk9SdFNSaWFNODE1UUxLT2t0cW42N3FvQzVqaGhrVWRsZXJCWXk5YjBoSm5GZDdURmRwclorYWpGdS9XeFgvbS9ITnNYOEhYaG4"
    },
    "selected_from": {
-    "name": "dc0b7067283302d0",
-    "part_number": "d440e8dff7fa4aaf",
-    "dimensionCharging": "230394bf3259822c",
-    "price": "d8029af65d707566",
-    "img_url": "376d9807474095a3"
+    "name": "c5181e4adc334780",
+    "part_number": "3fa5835e4f3248fa",
+    "dimensionCharging": "0e87413cefc14907",
+    "price": "84191c2838b73b74",
+    "img_url": "5e28df547e1a84ce"
    }
   },
   "captures": [
    {
-    "capture_id": "0350d55395b9",
+    "capture_id": "81a9ecf4bfb6",
     "source": "apple_cn",
     "url": "https://www.apple.com.cn/shop/buy-airpods/airpods-5",
     "method": "GET",
@@ -228,19 +228,19 @@
     "status": "success",
     "http_status": 200,
     "error": "",
-    "response_raw": "<externalized:76176e7ba6c715296084955095a72128d65f44dc4d259e931b649a1a34cd765e>",
-    "response_hash": "76176e7ba6c71529",
-    "raw_ref": "data/apple/raw/76176e7ba6c715296084955095a72128d65f44dc4d259e931b649a1a34cd765e.html",
+    "response_raw": "<externalized:7334d34d9e8a48c5c6ccf936df747b999e77a8c060dd011f3db3ed7881b4bd82>",
+    "response_hash": "7334d34d9e8a48c5",
+    "raw_ref": "data/apple/raw/7334d34d9e8a48c5c6ccf936df747b999e77a8c060dd011f3db3ed7881b4bd82.html",
     "parser_version": "apple-cn-v1",
-    "fetched_at": "2026-12-17T08:29:02+08:00",
+    "fetched_at": "2026-12-18T06:23:21+08:00",
     "declared_at": ""
    }
   ],
   "assertions": [
    {
-    "assertion_id": "dc0b7067283302d0",
+    "assertion_id": "c5181e4adc334780",
     "subject_id": "CN:apple_cn:commodity:MKFT4CH/A",
-    "capture_id": "0350d55395b9",
+    "capture_id": "81a9ecf4bfb6",
     "source": "apple_cn",
     "attribute": "name",
     "raw_value": "购买 AirPods 5 - Apple (中国大陆)",
@@ -256,9 +256,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "d440e8dff7fa4aaf",
+    "assertion_id": "3fa5835e4f3248fa",
     "subject_id": "CN:apple_cn:commodity:MKFT4CH/A",
-    "capture_id": "0350d55395b9",
+    "capture_id": "81a9ecf4bfb6",
     "source": "apple_cn",
     "attribute": "part_number",
     "raw_value": "MKFT4CH/A",
@@ -274,9 +274,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "230394bf3259822c",
+    "assertion_id": "0e87413cefc14907",
     "subject_id": "CN:apple_cn:commodity:MKFT4CH/A",
-    "capture_id": "0350d55395b9",
+    "capture_id": "81a9ecf4bfb6",
     "source": "apple_cn",
     "attribute": "dimensionCharging",
     "raw_value": "wirelesscharging",
@@ -292,9 +292,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "d8029af65d707566",
+    "assertion_id": "84191c2838b73b74",
     "subject_id": "CN:apple_cn:commodity:MKFT4CH/A",
-    "capture_id": "0350d55395b9",
+    "capture_id": "81a9ecf4bfb6",
     "source": "apple_cn",
     "attribute": "price",
     "raw_value": "1149.00",
@@ -315,9 +315,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "376d9807474095a3",
+    "assertion_id": "5e28df547e1a84ce",
     "subject_id": "CN:apple_cn:commodity:MKFT4CH/A",
-    "capture_id": "0350d55395b9",
+    "capture_id": "81a9ecf4bfb6",
     "source": "apple_cn",
     "attribute": "img_url",
     "raw_value": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-5-wcc-select-202609_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=aFZUWmUrUDM2bFVzejhMU3AxSHJHendJQVRIbmUrVkgvaHR4ajlmK3pJN0hJa2hkRmxkTlJIMk9SdFNSaWFNODE1UUxLT2t0cW42N3FvQzVqaGhrVWRsZXJCWXk5YjBoSm5GZDdURmRwclorYWpGdS9XeFgvbS9ITnNYOEhYaG4",
@@ -333,7 +333,7 @@
     "normalization_rule_version": ""
    }
   ],
-  "fetched_at": "2026-12-17T08:29:02+08:00",
+  "fetched_at": "2026-12-18T06:23:21+08:00",
   "discovery": {
    "scope": "official_CN_preconfigured_SKUs",
    "completeness": "partial",
@@ -361,7 +361,7 @@
    "currency": "CNY",
    "price_kind": "sku",
    "price_status": "provided",
-   "price_fetched_at": "2026-12-17T08:29:02+08:00",
+   "price_fetched_at": "2026-12-18T06:23:22+08:00",
    "variant_attrs": {
     "dimensionColor": {
      "value": "purple",
@@ -383,16 +383,16 @@
     "img_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-max-select-202409-purple_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=azQxRkVJKzd6V3J0aGNqWFhLMzBmdEFZMGtjOXNTYXJEaHFYa1lFVzIyUnJHdFc3SWNOdWRSclF6WTRFc2h1eFJnYUxCQWt1UDJiRlJNZVhPYkVVc2hXdERnUW81QWI5aTlucjZuTWh1dnhzQVNZV1grZHBseDduSWhqSlA3QUE"
    },
    "selected_from": {
-    "name": "e33cd4116b9a4040",
-    "part_number": "2bc5b38f4b7fab18",
-    "dimensionColor": "4df760c045892b0b",
-    "price": "ed2470505852babd",
-    "img_url": "12e3be1fd2c82eb0"
+    "name": "ac10de5e0c8a58a7",
+    "part_number": "2bb7b1a3816dd529",
+    "dimensionColor": "0894da4d7220dc4a",
+    "price": "e008c49ff6817ce2",
+    "img_url": "fa18b9a01ae04f47"
    }
   },
   "captures": [
    {
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "url": "https://www.apple.com.cn/shop/buy-airpods/airpods-max-2",
     "method": "GET",
@@ -401,19 +401,19 @@
     "status": "success",
     "http_status": 200,
     "error": "",
-    "response_raw": "<externalized:e53b9a48eeb1cd039104dcbc736ff06f445c8ec611f7b3c0c39e3a430799dcf4>",
-    "response_hash": "e53b9a48eeb1cd03",
-    "raw_ref": "data/apple/raw/e53b9a48eeb1cd039104dcbc736ff06f445c8ec611f7b3c0c39e3a430799dcf4.html",
+    "response_raw": "<externalized:7451c9d866b7afd934e6edf4a9b28f264db25c2e2942dd6a65793c4caaa5bbb7>",
+    "response_hash": "7451c9d866b7afd9",
+    "raw_ref": "data/apple/raw/7451c9d866b7afd934e6edf4a9b28f264db25c2e2942dd6a65793c4caaa5bbb7.html",
     "parser_version": "apple-cn-v1",
-    "fetched_at": "2026-12-17T08:29:02+08:00",
+    "fetched_at": "2026-12-18T06:23:22+08:00",
     "declared_at": ""
    }
   ],
   "assertions": [
    {
-    "assertion_id": "e33cd4116b9a4040",
+    "assertion_id": "ac10de5e0c8a58a7",
     "subject_id": "CN:apple_cn:commodity:MHWP4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "name",
     "raw_value": "购买 AirPods Max 2 - Apple (中国大陆)",
@@ -429,9 +429,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "2bc5b38f4b7fab18",
+    "assertion_id": "2bb7b1a3816dd529",
     "subject_id": "CN:apple_cn:commodity:MHWP4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "part_number",
     "raw_value": "MHWP4CH/A",
@@ -447,9 +447,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "4df760c045892b0b",
+    "assertion_id": "0894da4d7220dc4a",
     "subject_id": "CN:apple_cn:commodity:MHWP4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "dimensionColor",
     "raw_value": "purple",
@@ -465,9 +465,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "ed2470505852babd",
+    "assertion_id": "e008c49ff6817ce2",
     "subject_id": "CN:apple_cn:commodity:MHWP4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "price",
     "raw_value": "3999.00",
@@ -488,9 +488,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "12e3be1fd2c82eb0",
+    "assertion_id": "fa18b9a01ae04f47",
     "subject_id": "CN:apple_cn:commodity:MHWP4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "img_url",
     "raw_value": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-max-select-202409-purple_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=azQxRkVJKzd6V3J0aGNqWFhLMzBmdEFZMGtjOXNTYXJEaHFYa1lFVzIyUnJHdFc3SWNOdWRSclF6WTRFc2h1eFJnYUxCQWt1UDJiRlJNZVhPYkVVc2hXdERnUW81QWI5aTlucjZuTWh1dnhzQVNZV1grZHBseDduSWhqSlA3QUE",
@@ -506,7 +506,7 @@
     "normalization_rule_version": ""
    }
   ],
-  "fetched_at": "2026-12-17T08:29:02+08:00",
+  "fetched_at": "2026-12-18T06:23:22+08:00",
   "discovery": {
    "scope": "official_CN_preconfigured_SKUs",
    "completeness": "partial",
@@ -534,7 +534,7 @@
    "currency": "CNY",
    "price_kind": "sku",
    "price_status": "provided",
-   "price_fetched_at": "2026-12-17T08:29:02+08:00",
+   "price_fetched_at": "2026-12-18T06:23:22+08:00",
    "variant_attrs": {
     "dimensionColor": {
      "value": "blue",
@@ -556,16 +556,16 @@
     "img_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-max-select-202409-blue_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=azQxRkVJKzd6V3J0aGNqWFhLMzBmaVZsckZUTTZZd1pFb3lRTGNlYkF0Yy9BSXRGSWdwVEs0NXdLd3JPRVQ3TGROL2hTdHRlcnVBMFhCNlFSVHgrS01jL2RQeWJYZ1FmWXUzRFBMSzJrTlJTZy9JeUNjV2pzbzd6anYzTldHVWw"
    },
    "selected_from": {
-    "name": "1dd1cf885fd81b29",
-    "part_number": "e7ef1f205d8330fe",
-    "dimensionColor": "1e67a6e15c7e9646",
-    "price": "ee3387064357e041",
-    "img_url": "d48b30fa7f88e34e"
+    "name": "d862aabaf4e063b6",
+    "part_number": "de0f365c54c2e519",
+    "dimensionColor": "fb7953abd03aebc4",
+    "price": "0908dfc51cdd9937",
+    "img_url": "f8f36b429294f531"
    }
   },
   "captures": [
    {
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "url": "https://www.apple.com.cn/shop/buy-airpods/airpods-max-2",
     "method": "GET",
@@ -574,19 +574,19 @@
     "status": "success",
     "http_status": 200,
     "error": "",
-    "response_raw": "<externalized:e53b9a48eeb1cd039104dcbc736ff06f445c8ec611f7b3c0c39e3a430799dcf4>",
-    "response_hash": "e53b9a48eeb1cd03",
-    "raw_ref": "data/apple/raw/e53b9a48eeb1cd039104dcbc736ff06f445c8ec611f7b3c0c39e3a430799dcf4.html",
+    "response_raw": "<externalized:7451c9d866b7afd934e6edf4a9b28f264db25c2e2942dd6a65793c4caaa5bbb7>",
+    "response_hash": "7451c9d866b7afd9",
+    "raw_ref": "data/apple/raw/7451c9d866b7afd934e6edf4a9b28f264db25c2e2942dd6a65793c4caaa5bbb7.html",
     "parser_version": "apple-cn-v1",
-    "fetched_at": "2026-12-17T08:29:02+08:00",
+    "fetched_at": "2026-12-18T06:23:22+08:00",
     "declared_at": ""
    }
   ],
   "assertions": [
    {
-    "assertion_id": "1dd1cf885fd81b29",
+    "assertion_id": "d862aabaf4e063b6",
     "subject_id": "CN:apple_cn:commodity:MHWM4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "name",
     "raw_value": "购买 AirPods Max 2 - Apple (中国大陆)",
@@ -602,9 +602,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "e7ef1f205d8330fe",
+    "assertion_id": "de0f365c54c2e519",
     "subject_id": "CN:apple_cn:commodity:MHWM4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "part_number",
     "raw_value": "MHWM4CH/A",
@@ -620,9 +620,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "1e67a6e15c7e9646",
+    "assertion_id": "fb7953abd03aebc4",
     "subject_id": "CN:apple_cn:commodity:MHWM4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "dimensionColor",
     "raw_value": "blue",
@@ -638,9 +638,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "ee3387064357e041",
+    "assertion_id": "0908dfc51cdd9937",
     "subject_id": "CN:apple_cn:commodity:MHWM4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "price",
     "raw_value": "3999.00",
@@ -661,9 +661,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "d48b30fa7f88e34e",
+    "assertion_id": "f8f36b429294f531",
     "subject_id": "CN:apple_cn:commodity:MHWM4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "img_url",
     "raw_value": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-max-select-202409-blue_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=azQxRkVJKzd6V3J0aGNqWFhLMzBmaVZsckZUTTZZd1pFb3lRTGNlYkF0Yy9BSXRGSWdwVEs0NXdLd3JPRVQ3TGROL2hTdHRlcnVBMFhCNlFSVHgrS01jL2RQeWJYZ1FmWXUzRFBMSzJrTlJTZy9JeUNjV2pzbzd6anYzTldHVWw",
@@ -679,7 +679,7 @@
     "normalization_rule_version": ""
    }
   ],
-  "fetched_at": "2026-12-17T08:29:02+08:00",
+  "fetched_at": "2026-12-18T06:23:22+08:00",
   "discovery": {
    "scope": "official_CN_preconfigured_SKUs",
    "completeness": "partial",
@@ -707,7 +707,7 @@
    "currency": "CNY",
    "price_kind": "sku",
    "price_status": "provided",
-   "price_fetched_at": "2026-12-17T08:29:02+08:00",
+   "price_fetched_at": "2026-12-18T06:23:22+08:00",
    "variant_attrs": {
     "dimensionColor": {
      "value": "midnight",
@@ -729,16 +729,16 @@
     "img_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-max-select-202409-midnight_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=azQxRkVJKzd6V3J0aGNqWFhLMzBmdmVWNWdHYnp5cHkwMldsSElEOHpyd0cyWGRFNFZ5QTk3bFlteis2Q2NNaWpENFdPQTN0TWQ4ejhtTWxrUHVDeElGZGV2eWhZaEljUzNSeDlxcDVuWGszbTFldUtUQzN0ellEWHZ3UUFYSS8"
    },
    "selected_from": {
-    "name": "c056d8847f3dc2f8",
-    "part_number": "7cff14475b7b6085",
-    "dimensionColor": "b138498eb99fe50c",
-    "price": "482ae5d34627a845",
-    "img_url": "93ea24f1bf2abb8f"
+    "name": "545462c1714c5799",
+    "part_number": "fcc0194ac358b062",
+    "dimensionColor": "2860a1eeb2158a45",
+    "price": "1915ac63a624b8ff",
+    "img_url": "9e758c4ffcb22b22"
    }
   },
   "captures": [
    {
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "url": "https://www.apple.com.cn/shop/buy-airpods/airpods-max-2",
     "method": "GET",
@@ -747,19 +747,19 @@
     "status": "success",
     "http_status": 200,
     "error": "",
-    "response_raw": "<externalized:e53b9a48eeb1cd039104dcbc736ff06f445c8ec611f7b3c0c39e3a430799dcf4>",
-    "response_hash": "e53b9a48eeb1cd03",
-    "raw_ref": "data/apple/raw/e53b9a48eeb1cd039104dcbc736ff06f445c8ec611f7b3c0c39e3a430799dcf4.html",
+    "response_raw": "<externalized:7451c9d866b7afd934e6edf4a9b28f264db25c2e2942dd6a65793c4caaa5bbb7>",
+    "response_hash": "7451c9d866b7afd9",
+    "raw_ref": "data/apple/raw/7451c9d866b7afd934e6edf4a9b28f264db25c2e2942dd6a65793c4caaa5bbb7.html",
     "parser_version": "apple-cn-v1",
-    "fetched_at": "2026-12-17T08:29:02+08:00",
+    "fetched_at": "2026-12-18T06:23:22+08:00",
     "declared_at": ""
    }
   ],
   "assertions": [
    {
-    "assertion_id": "c056d8847f3dc2f8",
+    "assertion_id": "545462c1714c5799",
     "subject_id": "CN:apple_cn:commodity:MHWK4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "name",
     "raw_value": "购买 AirPods Max 2 - Apple (中国大陆)",
@@ -775,9 +775,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "7cff14475b7b6085",
+    "assertion_id": "fcc0194ac358b062",
     "subject_id": "CN:apple_cn:commodity:MHWK4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "part_number",
     "raw_value": "MHWK4CH/A",
@@ -793,9 +793,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "b138498eb99fe50c",
+    "assertion_id": "2860a1eeb2158a45",
     "subject_id": "CN:apple_cn:commodity:MHWK4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "dimensionColor",
     "raw_value": "midnight",
@@ -811,9 +811,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "482ae5d34627a845",
+    "assertion_id": "1915ac63a624b8ff",
     "subject_id": "CN:apple_cn:commodity:MHWK4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "price",
     "raw_value": "3999.00",
@@ -834,9 +834,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "93ea24f1bf2abb8f",
+    "assertion_id": "9e758c4ffcb22b22",
     "subject_id": "CN:apple_cn:commodity:MHWK4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "img_url",
     "raw_value": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-max-select-202409-midnight_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=azQxRkVJKzd6V3J0aGNqWFhLMzBmdmVWNWdHYnp5cHkwMldsSElEOHpyd0cyWGRFNFZ5QTk3bFlteis2Q2NNaWpENFdPQTN0TWQ4ejhtTWxrUHVDeElGZGV2eWhZaEljUzNSeDlxcDVuWGszbTFldUtUQzN0ellEWHZ3UUFYSS8",
@@ -852,7 +852,7 @@
     "normalization_rule_version": ""
    }
   ],
-  "fetched_at": "2026-12-17T08:29:02+08:00",
+  "fetched_at": "2026-12-18T06:23:22+08:00",
   "discovery": {
    "scope": "official_CN_preconfigured_SKUs",
    "completeness": "partial",
@@ -880,7 +880,7 @@
    "currency": "CNY",
    "price_kind": "sku",
    "price_status": "provided",
-   "price_fetched_at": "2026-12-17T08:29:02+08:00",
+   "price_fetched_at": "2026-12-18T06:23:22+08:00",
    "variant_attrs": {
     "dimensionColor": {
      "value": "starlight",
@@ -902,16 +902,16 @@
     "img_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-max-select-202409-starlight_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=azQxRkVJKzd6V3J0aGNqWFhLMzBmdWd1NjlYUXFPTDZEK2xySGJScW1PS1Rpbjg5MjlaRWkwN0JTZEtNR2p3b2dmcFJCOTlLWlREUEJzL3lTN2VnL0cvVnNUQWxFNHNrME94a1pxdUNOU29FM01jakdGSHhMVXhHQ21YeXBIKzU"
    },
    "selected_from": {
-    "name": "d66268b9a62cb6ae",
-    "part_number": "61d6d016da3c2409",
-    "dimensionColor": "99f205c774fee520",
-    "price": "941241f100764a92",
-    "img_url": "d29462ce3c6b2e7e"
+    "name": "233a8aba6be453ce",
+    "part_number": "45025b17ab50925e",
+    "dimensionColor": "68144945056c4f5e",
+    "price": "3b3945113457b525",
+    "img_url": "d694003e9fbf337f"
    }
   },
   "captures": [
    {
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "url": "https://www.apple.com.cn/shop/buy-airpods/airpods-max-2",
     "method": "GET",
@@ -920,19 +920,19 @@
     "status": "success",
     "http_status": 200,
     "error": "",
-    "response_raw": "<externalized:e53b9a48eeb1cd039104dcbc736ff06f445c8ec611f7b3c0c39e3a430799dcf4>",
-    "response_hash": "e53b9a48eeb1cd03",
-    "raw_ref": "data/apple/raw/e53b9a48eeb1cd039104dcbc736ff06f445c8ec611f7b3c0c39e3a430799dcf4.html",
+    "response_raw": "<externalized:7451c9d866b7afd934e6edf4a9b28f264db25c2e2942dd6a65793c4caaa5bbb7>",
+    "response_hash": "7451c9d866b7afd9",
+    "raw_ref": "data/apple/raw/7451c9d866b7afd934e6edf4a9b28f264db25c2e2942dd6a65793c4caaa5bbb7.html",
     "parser_version": "apple-cn-v1",
-    "fetched_at": "2026-12-17T08:29:02+08:00",
+    "fetched_at": "2026-12-18T06:23:22+08:00",
     "declared_at": ""
    }
   ],
   "assertions": [
    {
-    "assertion_id": "d66268b9a62cb6ae",
+    "assertion_id": "233a8aba6be453ce",
     "subject_id": "CN:apple_cn:commodity:MHWL4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "name",
     "raw_value": "购买 AirPods Max 2 - Apple (中国大陆)",
@@ -948,9 +948,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "61d6d016da3c2409",
+    "assertion_id": "45025b17ab50925e",
     "subject_id": "CN:apple_cn:commodity:MHWL4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "part_number",
     "raw_value": "MHWL4CH/A",
@@ -966,9 +966,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "99f205c774fee520",
+    "assertion_id": "68144945056c4f5e",
     "subject_id": "CN:apple_cn:commodity:MHWL4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "dimensionColor",
     "raw_value": "starlight",
@@ -984,9 +984,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "941241f100764a92",
+    "assertion_id": "3b3945113457b525",
     "subject_id": "CN:apple_cn:commodity:MHWL4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "price",
     "raw_value": "3999.00",
@@ -1007,9 +1007,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "d29462ce3c6b2e7e",
+    "assertion_id": "d694003e9fbf337f",
     "subject_id": "CN:apple_cn:commodity:MHWL4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "img_url",
     "raw_value": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-max-select-202409-starlight_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=azQxRkVJKzd6V3J0aGNqWFhLMzBmdWd1NjlYUXFPTDZEK2xySGJScW1PS1Rpbjg5MjlaRWkwN0JTZEtNR2p3b2dmcFJCOTlLWlREUEJzL3lTN2VnL0cvVnNUQWxFNHNrME94a1pxdUNOU29FM01jakdGSHhMVXhHQ21YeXBIKzU",
@@ -1025,7 +1025,7 @@
     "normalization_rule_version": ""
    }
   ],
-  "fetched_at": "2026-12-17T08:29:02+08:00",
+  "fetched_at": "2026-12-18T06:23:22+08:00",
   "discovery": {
    "scope": "official_CN_preconfigured_SKUs",
    "completeness": "partial",
@@ -1053,7 +1053,7 @@
    "currency": "CNY",
    "price_kind": "sku",
    "price_status": "provided",
-   "price_fetched_at": "2026-12-17T08:29:02+08:00",
+   "price_fetched_at": "2026-12-18T06:23:22+08:00",
    "variant_attrs": {
     "dimensionColor": {
      "value": "orange",
@@ -1075,16 +1075,16 @@
     "img_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-max-select-202409-orange_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=azQxRkVJKzd6V3J0aGNqWFhLMzBmbVl3dU4zNmtlQ1czYnJUSEJUcWowRnJHdFc3SWNOdWRSclF6WTRFc2h1eFJnYUxCQWt1UDJiRlJNZVhPYkVVc2hXdERnUW81QWI5aTlucjZuTWh1dnk3Zm5tZm5FR0tlWnFHbkRhQU5lZmc"
    },
    "selected_from": {
-    "name": "78f42cea0036dc62",
-    "part_number": "1a25b010f9c7ea91",
-    "dimensionColor": "cd8f70ec94515918",
-    "price": "d0579bed1b2233fd",
-    "img_url": "4bb38a3ca0770547"
+    "name": "ebf8d234c9310fc3",
+    "part_number": "634001769a611638",
+    "dimensionColor": "8b71f1bf9401bd15",
+    "price": "7bd0e312826e740a",
+    "img_url": "72f8d0aecb9a2d41"
    }
   },
   "captures": [
    {
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "url": "https://www.apple.com.cn/shop/buy-airpods/airpods-max-2",
     "method": "GET",
@@ -1093,19 +1093,19 @@
     "status": "success",
     "http_status": 200,
     "error": "",
-    "response_raw": "<externalized:e53b9a48eeb1cd039104dcbc736ff06f445c8ec611f7b3c0c39e3a430799dcf4>",
-    "response_hash": "e53b9a48eeb1cd03",
-    "raw_ref": "data/apple/raw/e53b9a48eeb1cd039104dcbc736ff06f445c8ec611f7b3c0c39e3a430799dcf4.html",
+    "response_raw": "<externalized:7451c9d866b7afd934e6edf4a9b28f264db25c2e2942dd6a65793c4caaa5bbb7>",
+    "response_hash": "7451c9d866b7afd9",
+    "raw_ref": "data/apple/raw/7451c9d866b7afd934e6edf4a9b28f264db25c2e2942dd6a65793c4caaa5bbb7.html",
     "parser_version": "apple-cn-v1",
-    "fetched_at": "2026-12-17T08:29:02+08:00",
+    "fetched_at": "2026-12-18T06:23:22+08:00",
     "declared_at": ""
    }
   ],
   "assertions": [
    {
-    "assertion_id": "78f42cea0036dc62",
+    "assertion_id": "ebf8d234c9310fc3",
     "subject_id": "CN:apple_cn:commodity:MHWN4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "name",
     "raw_value": "购买 AirPods Max 2 - Apple (中国大陆)",
@@ -1121,9 +1121,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "1a25b010f9c7ea91",
+    "assertion_id": "634001769a611638",
     "subject_id": "CN:apple_cn:commodity:MHWN4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "part_number",
     "raw_value": "MHWN4CH/A",
@@ -1139,9 +1139,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "cd8f70ec94515918",
+    "assertion_id": "8b71f1bf9401bd15",
     "subject_id": "CN:apple_cn:commodity:MHWN4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "dimensionColor",
     "raw_value": "orange",
@@ -1157,9 +1157,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "d0579bed1b2233fd",
+    "assertion_id": "7bd0e312826e740a",
     "subject_id": "CN:apple_cn:commodity:MHWN4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "price",
     "raw_value": "3999.00",
@@ -1180,9 +1180,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "4bb38a3ca0770547",
+    "assertion_id": "72f8d0aecb9a2d41",
     "subject_id": "CN:apple_cn:commodity:MHWN4CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "img_url",
     "raw_value": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-max-select-202409-orange_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=azQxRkVJKzd6V3J0aGNqWFhLMzBmbVl3dU4zNmtlQ1czYnJUSEJUcWowRnJHdFc3SWNOdWRSclF6WTRFc2h1eFJnYUxCQWt1UDJiRlJNZVhPYkVVc2hXdERnUW81QWI5aTlucjZuTWh1dnk3Zm5tZm5FR0tlWnFHbkRhQU5lZmc",
@@ -1198,7 +1198,7 @@
     "normalization_rule_version": ""
    }
   ],
-  "fetched_at": "2026-12-17T08:29:02+08:00",
+  "fetched_at": "2026-12-18T06:23:22+08:00",
   "discovery": {
    "scope": "official_CN_preconfigured_SKUs",
    "completeness": "partial",
@@ -1226,7 +1226,7 @@
    "currency": "CNY",
    "price_kind": "sku",
    "price_status": "provided",
-   "price_fetched_at": "2026-12-17T08:29:02+08:00",
+   "price_fetched_at": "2026-12-18T06:23:22+08:00",
    "variant_attrs": {
     "dimensionColor": {
      "value": "silver_product_red",
@@ -1248,16 +1248,16 @@
     "img_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-max-finish-select-202611-red_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=WHdkUGUySFRRb2YyL096SVh6UFV1R1pwaGg2Nm8yT1NMckpNU3ZGcjRSdXprTUo1NmJWQUtNay9rM24xNlUrREUwT2lRYmgxaWtndVhEd2ozVUt5R21DblVxUlc2SFFiUGJQdTRPZ3c2L2d2QkpCNFNFb2tkbEIySFh1aThXdDg"
    },
    "selected_from": {
-    "name": "b95ef7f330299062",
-    "part_number": "08aab675555ebcd7",
-    "dimensionColor": "51a859037c364362",
-    "price": "ff0928d2e7fec5e7",
-    "img_url": "ede4408101daa049"
+    "name": "edbf279f4933ac6f",
+    "part_number": "c39615876479edea",
+    "dimensionColor": "4b0d401c7ed2e238",
+    "price": "9020bb6cf163f3c6",
+    "img_url": "eb408b7f35d882f5"
    }
   },
   "captures": [
    {
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "url": "https://www.apple.com.cn/shop/buy-airpods/airpods-max-2",
     "method": "GET",
@@ -1266,19 +1266,19 @@
     "status": "success",
     "http_status": 200,
     "error": "",
-    "response_raw": "<externalized:e53b9a48eeb1cd039104dcbc736ff06f445c8ec611f7b3c0c39e3a430799dcf4>",
-    "response_hash": "e53b9a48eeb1cd03",
-    "raw_ref": "data/apple/raw/e53b9a48eeb1cd039104dcbc736ff06f445c8ec611f7b3c0c39e3a430799dcf4.html",
+    "response_raw": "<externalized:7451c9d866b7afd934e6edf4a9b28f264db25c2e2942dd6a65793c4caaa5bbb7>",
+    "response_hash": "7451c9d866b7afd9",
+    "raw_ref": "data/apple/raw/7451c9d866b7afd934e6edf4a9b28f264db25c2e2942dd6a65793c4caaa5bbb7.html",
     "parser_version": "apple-cn-v1",
-    "fetched_at": "2026-12-17T08:29:02+08:00",
+    "fetched_at": "2026-12-18T06:23:22+08:00",
     "declared_at": ""
    }
   ],
   "assertions": [
    {
-    "assertion_id": "b95ef7f330299062",
+    "assertion_id": "edbf279f4933ac6f",
     "subject_id": "CN:apple_cn:commodity:MKU14CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "name",
     "raw_value": "购买 AirPods Max 2 - Apple (中国大陆)",
@@ -1294,9 +1294,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "08aab675555ebcd7",
+    "assertion_id": "c39615876479edea",
     "subject_id": "CN:apple_cn:commodity:MKU14CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "part_number",
     "raw_value": "MKU14CH/A",
@@ -1312,9 +1312,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "51a859037c364362",
+    "assertion_id": "4b0d401c7ed2e238",
     "subject_id": "CN:apple_cn:commodity:MKU14CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "dimensionColor",
     "raw_value": "silver_product_red",
@@ -1330,9 +1330,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "ff0928d2e7fec5e7",
+    "assertion_id": "9020bb6cf163f3c6",
     "subject_id": "CN:apple_cn:commodity:MKU14CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "price",
     "raw_value": "3999.00",
@@ -1353,9 +1353,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "ede4408101daa049",
+    "assertion_id": "eb408b7f35d882f5",
     "subject_id": "CN:apple_cn:commodity:MKU14CH/A",
-    "capture_id": "c52c2571f171",
+    "capture_id": "12b2435b108b",
     "source": "apple_cn",
     "attribute": "img_url",
     "raw_value": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-max-finish-select-202611-red_FV1?wid=976&hei=916&fmt=jpeg&qlt=90&.v=WHdkUGUySFRRb2YyL096SVh6UFV1R1pwaGg2Nm8yT1NMckpNU3ZGcjRSdXprTUo1NmJWQUtNay9rM24xNlUrREUwT2lRYmgxaWtndVhEd2ozVUt5R21DblVxUlc2SFFiUGJQdTRPZ3c2L2d2QkpCNFNFb2tkbEIySFh1aThXdDg",
@@ -1371,7 +1371,7 @@
     "normalization_rule_version": ""
    }
   ],
-  "fetched_at": "2026-12-17T08:29:02+08:00",
+  "fetched_at": "2026-12-18T06:23:22+08:00",
   "discovery": {
    "scope": "official_CN_preconfigured_SKUs",
    "completeness": "partial",
@@ -1399,7 +1399,7 @@
    "currency": "CNY",
    "price_kind": "sku",
    "price_status": "provided",
-   "price_fetched_at": "2026-12-17T08:29:03+08:00",
+   "price_fetched_at": "2026-12-18T06:23:23+08:00",
    "variant_attrs": {}
   },
   "view": {
@@ -1411,15 +1411,15 @@
     "img_url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-pro-3-hero-select-202509?wid=940&hei=1112&fmt=png-alpha&.v=cmp4MmZ6OWxOeHNNTXh4SzlBNUpEb1RucE9zZTI5eEREaWZpY29lSld3eWpxMXNjUlV4SEN2MTZxWE5rL3l2d3AxemF2anFla0E2R0xKdlltYU9XUXo5dGhRWlhERVM3YlhPemV3RUhPMzUrYWpGdS9XeFgvbS9ITnNYOEhYaG4"
    },
    "selected_from": {
-    "name": "8c99e27d44d44066",
-    "part_number": "403a88fb0d16e14d",
-    "price": "0e1fc6aa4ec8ce63",
-    "img_url": "873f8d21045a3556"
+    "name": "24bb2cc34d389029",
+    "part_number": "10913982ffa1c55b",
+    "price": "010f397897c5182e",
+    "img_url": "cacb18a1dbed00a6"
    }
   },
   "captures": [
    {
-    "capture_id": "2f85df0981f0",
+    "capture_id": "7f6ffd2a9360",
     "source": "apple_cn",
     "url": "https://www.apple.com.cn/shop/buy-airpods/airpods-pro-3",
     "method": "GET",
@@ -1428,19 +1428,19 @@
     "status": "success",
     "http_status": 200,
     "error": "",
-    "response_raw": "<externalized:9b869e42ec19f99d94341cb5ce2b19e9cf1c8d417e39caf5d2365af69ae41fcb>",
-    "response_hash": "9b869e42ec19f99d",
-    "raw_ref": "data/apple/raw/9b869e42ec19f99d94341cb5ce2b19e9cf1c8d417e39caf5d2365af69ae41fcb.html",
+    "response_raw": "<externalized:50de3d8a40e05cf201d4846b2947d26c70dab4df9dce688a008a68dc806c9869>",
+    "response_hash": "50de3d8a40e05cf2",
+    "raw_ref": "data/apple/raw/50de3d8a40e05cf201d4846b2947d26c70dab4df9dce688a008a68dc806c9869.html",
     "parser_version": "apple-cn-v1",
-    "fetched_at": "2026-12-17T08:29:03+08:00",
+    "fetched_at": "2026-12-18T06:23:23+08:00",
     "declared_at": ""
    }
   ],
   "assertions": [
    {
-    "assertion_id": "8c99e27d44d44066",
+    "assertion_id": "24bb2cc34d389029",
     "subject_id": "CN:apple_cn:commodity:MFHP4CH/A",
-    "capture_id": "2f85df0981f0",
+    "capture_id": "7f6ffd2a9360",
     "source": "apple_cn",
     "attribute": "name",
     "raw_value": "购买 AirPods Pro 3 - Apple (中国大陆)",
@@ -1456,9 +1456,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "403a88fb0d16e14d",
+    "assertion_id": "10913982ffa1c55b",
     "subject_id": "CN:apple_cn:commodity:MFHP4CH/A",
-    "capture_id": "2f85df0981f0",
+    "capture_id": "7f6ffd2a9360",
     "source": "apple_cn",
     "attribute": "part_number",
     "raw_value": "MFHP4CH/A",
@@ -1474,9 +1474,9 @@
     "normalization_rule_version": ""
    },
    {
-    "assertion_id": "0e1fc6aa4ec8ce63",
+    "assertion_id": "010f397897c5182e",
     "subject_id": "CN:apple_cn:commodity:MFHP4CH/A",
-    "capture_id": "2f85df0981f0",
+    "capture_id": "7f6ffd2a9360",
     "source": "apple_cn",
     "attribute": "price",
     "raw_value": "1899.00",
@@ -1497,9 +1497,9 @@
     "normalization_rule_version": "apple-cn-v1"
    },
    {
-    "assertion_id": "873f8d21045a3556",
+    "assertion_id": "cacb18a1dbed00a6",
     "subject_id": "CN:apple_cn:commodity:MFHP4CH/A",
-    "capture_id": "2f85df0981f0",
+    "capture_id": "7f6ffd2a9360",
     "source": "apple_cn",
     "attribute": "img_url",
     "raw_value": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-pro-3-hero-select-202509?wid=940&hei=1112&fmt=png-alpha&.v=cmp4MmZ6OWxOeHNNTXh4SzlBNUpEb1RucE9zZTI5eEREaWZpY29lSld3eWpxMXNjUlV4SEN2MTZxWE5rL3l2d3AxemF2anFla0E2R0xKdlltYU9XUXo5dGhRWlhERVM3YlhPemV3RUhPMzUrYWpGdS9XeFgvbS9ITnNYOEhYaG4",
@@ -1515,7 +1515,7 @@
     "normalization_rule_version": ""
    }
   ],
-  "fetched_at": "2026-12-17T08:29:03+08:00",
+  "fetched_at": "2026-12-18T06:23:23+08:00",
   "discovery": {
    "scope": "official_CN_preconfigured_SKUs",
    "completeness": "partial",
