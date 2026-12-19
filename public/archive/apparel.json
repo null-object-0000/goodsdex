@@ -9104,5 +9104,58 @@
    "display": null,
    "usage": []
   }
+ },
+ {
+  "id": "CN:mi_cn:product:25993",
+  "name": "米家旅行箱 Pro",
+  "kind": "machine",
+  "category": "旅行箱",
+  "categories": [
+   "旅行箱"
+  ],
+  "price": 799,
+  "market_price": 999,
+  "gid": 2230017513,
+  "image": "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/01F4208305F2649F97941062C54BF5EA_1795082123104.png",
+  "fetched_at": "2026-12-20T06:34:50+08:00",
+  "params": {
+   "pc_main_images": [
+    {
+     "url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/164582CDD8FFC66ABD1C2D2F5336299E.png",
+     "locator": "$.data.goods_list[0].goods_info.imgs[0]"
+    },
+    {
+     "url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/378EC6DFA2A45404777B73A8198B4A25.png",
+     "locator": "$.data.goods_list[0].goods_info.imgs[1]"
+    }
+   ]
+  },
+  "name_source": {
+   "kind": "mobile_api",
+   "url": "https://m.mi.com/mtop/xiaomishop/product/info?gid=2230017513",
+   "capture_id": "ea05f38b5228",
+   "requested_at": "2026-12-20T06:34:52+08:00",
+   "sha256": "d01ffc4c24164d83",
+   "product_id": "25993",
+   "identity_verified": true
+  },
+  "on_sale": true,
+  "is_accessory": false,
+  "image_status": "available",
+  "image_checked_at": "2026-12-20T06:34:55+08:00",
+  "image_source": "mi_cn_mtop_cover",
+  "image_source_url": "https://m.mi.com/mtop/xiaomishop/product/info",
+  "image_captured_at": "2026-12-20T06:34:55+08:00",
+  "image_scope": "model",
+  "image_note": "$.data.goodsInfo.goodsList[0].imgUrl; exact productId=25993",
+  "release_decision": {
+   "date": null,
+   "precision": null,
+   "source": null,
+   "display": null,
+   "usage": []
+  },
+  "brand": "小米",
+  "brand_source": "id_prefix"
  }
 ]
