@@ -41372,5 +41372,53 @@
     "保护壳"
    ]
   }
+ },
+ {
+  "id": "CN:mi_cn:product:20777",
+  "name": "Sporty Wrapper 回环运动腕带",
+  "kind": "accessory",
+  "category": "穿戴配件",
+  "categories": [
+   "穿戴配件"
+  ],
+  "price": 69,
+  "market_price": 69,
+  "gid": 2230003161,
+  "image": "https://cdn.cnbj1.fds.api.mi-img.com/nr-pub/202411251542_89bc8943f171240d6f12899b211e1ac8.png",
+  "fetched_at": "2026-12-27T07:03:50+08:00",
+  "params": {
+   "pc_main_images": [
+    {
+     "url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/7CBFDF967F493FC2792D49B312E90375.png",
+     "locator": "$.data.goods_list[0].goods_info.imgs[0]"
+    }
+   ]
+  },
+  "name_source": {
+   "kind": "mobile_api",
+   "url": "https://m.mi.com/mtop/xiaomishop/product/info?gid=2230003161",
+   "capture_id": "e96319a42b23",
+   "requested_at": "2026-12-27T07:03:52+08:00",
+   "sha256": "e463fd538438c2e2",
+   "product_id": "20777",
+   "identity_verified": true
+  },
+  "on_sale": true,
+  "is_accessory": true,
+  "image_status": "available",
+  "image_checked_at": "2026-12-27T07:03:53+08:00",
+  "image_source": "mi_cn_mtop_cover",
+  "image_source_url": "https://m.mi.com/mtop/xiaomishop/product/info",
+  "image_captured_at": "2026-12-27T07:03:53+08:00",
+  "image_scope": "model",
+  "image_note": "$.data.goodsInfo.goodsList[0].imgUrl; exact productId=20777",
+  "brand": "小米",
+  "brand_source": "id_prefix",
+  "excluded_reason": "accessory:category",
+  "exclusion": {
+   "accessory": true,
+   "basis": "category",
+   "matched": "穿戴配件"
+  }
  }
 ]

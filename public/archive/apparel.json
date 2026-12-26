@@ -9157,5 +9157,54 @@
   },
   "brand": "小米",
   "brand_source": "id_prefix"
+ },
+ {
+  "id": "CN:mi_cn:product:26208",
+  "name": "米家侧翻盖旅行箱2",
+  "kind": "unknown",
+  "category": "旅行箱",
+  "categories": [
+   "旅行箱"
+  ],
+  "price": 449,
+  "market_price": 549,
+  "gid": 2230018685,
+  "image": "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/7B6BC2DA02CE2DFD4D59988A361234EA_1797500195580.png",
+  "fetched_at": "2026-12-27T07:03:50+08:00",
+  "params": {
+   "pc_main_images": [
+    {
+     "url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/7F233F7675E8EBB3A0D1B297191B10EA.png",
+     "locator": "$.data.goods_list[0].goods_info.imgs[0]"
+    }
+   ]
+  },
+  "name_source": {
+   "kind": "mobile_api",
+   "url": "https://m.mi.com/mtop/xiaomishop/product/info?gid=2230018685",
+   "capture_id": "54ac66855456",
+   "requested_at": "2026-12-27T07:03:52+08:00",
+   "sha256": "637d5b149f5e4702",
+   "product_id": "26208",
+   "identity_verified": true
+  },
+  "on_sale": true,
+  "is_accessory": false,
+  "image_status": "available",
+  "image_checked_at": "2026-12-27T07:03:54+08:00",
+  "image_source": "mi_cn_mtop_cover",
+  "image_source_url": "https://m.mi.com/mtop/xiaomishop/product/info",
+  "image_captured_at": "2026-12-27T07:03:54+08:00",
+  "image_scope": "model",
+  "image_note": "$.data.goodsInfo.goodsList[0].imgUrl; exact productId=26208",
+  "release_decision": {
+   "date": null,
+   "precision": null,
+   "source": null,
+   "display": null,
+   "usage": []
+  },
+  "brand": "小米",
+  "brand_source": "id_prefix"
  }
 ]
