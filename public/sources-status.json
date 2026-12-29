@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T01:19:33Z",
+  "generatedAt": "2026-12-29T02:10:51Z",
   "sources": [
     {
       "sourceId": "refresh-prices",
       "workflow": ".github/workflows/refresh-prices.yml",
       "expectedIntervalMinutes": 1440,
-      "lastAttemptAt": "2026-12-27T22:28:44Z",
+      "lastAttemptAt": "2026-12-29T01:59:43Z",
       "lastSuccessAt": "2026-12-27T22:50:03Z",
-      "conclusion": "success",
-      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/52181286214",
+      "conclusion": "in_progress",
+      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/52429501550",
       "error": null,
       "stale": false,
       "staleReason": null
@@ -17,13 +17,13 @@
       "sourceId": "refresh-apple",
       "workflow": ".github/workflows/refresh-apple.yml",
       "expectedIntervalMinutes": 1440,
-      "lastAttemptAt": "2026-12-27T22:33:28Z",
+      "lastAttemptAt": "2026-12-29T02:01:26Z",
       "lastSuccessAt": "2026-12-24T00:22:28Z",
-      "conclusion": "failure",
-      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/52181842653",
-      "error": "Finalize once (dedupe, tombstones, normalization, shards): ValueError: Release family identity changed: CN:apple_cn:commodity:MKFT4CH/A",
+      "conclusion": "in_progress",
+      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/52429757860",
+      "error": null,
       "stale": true,
-      "staleReason": "已 97.0 小时无成功运行（预期每 1440 分钟）"
+      "staleReason": "已 121.8 小时无成功运行（预期每 1440 分钟）"
     },
     {
       "sourceId": "refresh-hp",
@@ -35,15 +35,15 @@
       "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/52101271768",
       "error": "Process completed with exit code 1.",
       "stale": true,
-      "staleReason": "已 422.6 小时无成功运行（预期每 10080 分钟）"
+      "staleReason": "已 447.4 小时无成功运行（预期每 10080 分钟）"
     },
     {
       "sourceId": "refresh-atour",
       "workflow": ".github/workflows/refresh-atour.yml",
       "expectedIntervalMinutes": 10080,
       "lastAttemptAt": "2026-12-28T01:05:53Z",
-      "lastSuccessAt": "2026-12-21T01:01:57Z",
-      "conclusion": "in_progress",
+      "lastSuccessAt": "2026-12-28T01:37:29Z",
+      "conclusion": "success",
       "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/52199681660",
       "error": null,
       "stale": false,
