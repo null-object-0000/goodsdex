@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31T01:13:25Z",
+  "generatedAt": "2026-12-31T23:56:34Z",
   "sources": [
     {
       "sourceId": "refresh-prices",
       "workflow": ".github/workflows/refresh-prices.yml",
       "expectedIntervalMinutes": 1440,
-      "lastAttemptAt": "2026-12-30T23:47:55Z",
+      "lastAttemptAt": "2026-12-31T23:44:32Z",
       "lastSuccessAt": "2026-12-31T00:10:30Z",
-      "conclusion": "success",
-      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/52864950628",
+      "conclusion": "in_progress",
+      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/53057291342",
       "error": null,
       "stale": false,
       "staleReason": null
@@ -17,13 +17,13 @@
       "sourceId": "refresh-apple",
       "workflow": ".github/workflows/refresh-apple.yml",
       "expectedIntervalMinutes": 1440,
-      "lastAttemptAt": "2026-12-30T23:52:27Z",
+      "lastAttemptAt": "2026-12-31T23:48:12Z",
       "lastSuccessAt": "2026-12-24T00:22:28Z",
-      "conclusion": "failure",
-      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/52865584995",
-      "error": "Finalize once (dedupe, tombstones, normalization, shards): ValueError: Release family identity changed: CN:apple_cn:commodity:MKFT4CH/A",
+      "conclusion": "in_progress",
+      "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/53057696874",
+      "error": null,
       "stale": true,
-      "staleReason": "已 168.8 小时无成功运行（预期每 1440 分钟）"
+      "staleReason": "已 191.6 小时无成功运行（预期每 1440 分钟）"
     },
     {
       "sourceId": "refresh-hp",
@@ -35,7 +35,7 @@
       "runUrl": "https://github.com/null-object-0000/goodsdex/actions/runs/52101271768",
       "error": "Process completed with exit code 1.",
       "stale": true,
-      "staleReason": "已 494.5 小时无成功运行（预期每 10080 分钟）"
+      "staleReason": "已 517.2 小时无成功运行（预期每 10080 分钟）"
     },
     {
       "sourceId": "refresh-atour",
